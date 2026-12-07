@@ -1,0 +1,119 @@
+{
+ "config": "C",
+ "arch": "unet",
+ "params_m": 1.925025,
+ "seed": 1,
+ "iters": 15000,
+ "beta": 0.0,
+ "val_psnr": 34.52467727661133,
+ "peak_gpu_gb": 5.946060288,
+ "minutes": 5.7322069764137265,
+ "log": [
+  {
+   "iter": 1000,
+   "reliable": 1.0,
+   "unreliable": 0.0
+  },
+  {
+   "iter": 2000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 2500,
+   "loss": 0.09727019816637039,
+   "val_psnr_teacher": 34.566078186035156,
+   "minutes": 0.7718703111012777
+  },
+  {
+   "iter": 3000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 4000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 5000,
+   "loss": 0.1037016212940216,
+   "val_psnr_teacher": 34.55815505981445,
+   "minutes": 1.7201115171114603
+  },
+  {
+   "iter": 5000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 6000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7500,
+   "loss": 0.10205115377902985,
+   "val_psnr_teacher": 34.54941940307617,
+   "minutes": 2.771074918905894
+  },
+  {
+   "iter": 8000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 9000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 10000,
+   "loss": 0.100316621363163,
+   "val_psnr_teacher": 34.539859771728516,
+   "minutes": 3.719018824895223
+  },
+  {
+   "iter": 10000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 11000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12500,
+   "loss": 0.09337139129638672,
+   "val_psnr_teacher": 34.52137756347656,
+   "minutes": 4.768079352378845
+  },
+  {
+   "iter": 13000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 14000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 15000,
+   "loss": 0.10256321728229523,
+   "val_psnr_teacher": 34.52467727661133,
+   "minutes": 5.717734257380168
+  }
+ ]
+}

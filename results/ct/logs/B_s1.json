@@ -1,0 +1,119 @@
+{
+ "config": "B",
+ "arch": "unet",
+ "params_m": 1.925025,
+ "seed": 1,
+ "iters": 15000,
+ "beta": 0.0,
+ "val_psnr": 28.734649658203125,
+ "peak_gpu_gb": 6.680481792,
+ "minutes": 4.8578490853309635,
+ "log": [
+  {
+   "iter": 1000,
+   "reliable": 1.0,
+   "unreliable": 0.0
+  },
+  {
+   "iter": 2000,
+   "reliable": 1.0,
+   "unreliable": 0.7390134334564209
+  },
+  {
+   "iter": 2500,
+   "loss": 0.0204925574362278,
+   "val_psnr_teacher": 28.732667922973633,
+   "minutes": 0.7009388208389282
+  },
+  {
+   "iter": 3000,
+   "reliable": 1.0,
+   "unreliable": 0.9004483819007874
+  },
+  {
+   "iter": 4000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 5000,
+   "loss": 0.01812586560845375,
+   "val_psnr_teacher": 28.73122215270996,
+   "minutes": 1.4647803823153178
+  },
+  {
+   "iter": 5000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 6000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7500,
+   "loss": 0.017188172787427902,
+   "val_psnr_teacher": 28.7332763671875,
+   "minutes": 2.3865490158398948
+  },
+  {
+   "iter": 8000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 9000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 10000,
+   "loss": 0.011530076153576374,
+   "val_psnr_teacher": 28.733247756958008,
+   "minutes": 3.148826555411021
+  },
+  {
+   "iter": 10000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 11000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12500,
+   "loss": 0.018041834235191345,
+   "val_psnr_teacher": 28.735124588012695,
+   "minutes": 4.07094384431839
+  },
+  {
+   "iter": 13000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 14000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 15000,
+   "loss": 0.015894174575805664,
+   "val_psnr_teacher": 28.734649658203125,
+   "minutes": 4.8349445780118305
+  }
+ ]
+}

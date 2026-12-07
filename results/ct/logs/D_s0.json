@@ -1,0 +1,119 @@
+{
+ "config": "D",
+ "arch": "unet",
+ "params_m": 1.925025,
+ "seed": 0,
+ "iters": 15000,
+ "beta": 0.01,
+ "val_psnr": 28.791126251220703,
+ "peak_gpu_gb": 6.741542912,
+ "minutes": 6.863343914349874,
+ "log": [
+  {
+   "iter": 1000,
+   "reliable": 1.0,
+   "unreliable": 0.0
+  },
+  {
+   "iter": 2000,
+   "reliable": 1.0,
+   "unreliable": 0.5847533345222473
+  },
+  {
+   "iter": 2500,
+   "loss": 0.12033126503229141,
+   "val_psnr_teacher": 28.76140785217285,
+   "minutes": 0.9200537085533143
+  },
+  {
+   "iter": 3000,
+   "reliable": 1.0,
+   "unreliable": 0.9103139042854309
+  },
+  {
+   "iter": 4000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 5000,
+   "loss": 0.11388445645570755,
+   "val_psnr_teacher": 28.760108947753906,
+   "minutes": 2.0483266830444338
+  },
+  {
+   "iter": 5000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 6000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7500,
+   "loss": 0.11569792777299881,
+   "val_psnr_teacher": 28.772836685180664,
+   "minutes": 3.32803449233373
+  },
+  {
+   "iter": 8000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 9000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 10000,
+   "loss": 0.11163996160030365,
+   "val_psnr_teacher": 28.782140731811523,
+   "minutes": 4.44550660053889
+  },
+  {
+   "iter": 10000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 11000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12500,
+   "loss": 0.10729590058326721,
+   "val_psnr_teacher": 28.789304733276367,
+   "minutes": 5.7224153478940325
+  },
+  {
+   "iter": 13000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 14000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 15000,
+   "loss": 0.11296253651380539,
+   "val_psnr_teacher": 28.791126251220703,
+   "minutes": 6.840602691968282
+  }
+ ]
+}

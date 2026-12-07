@@ -1,0 +1,15 @@
+patient,method,psnr,ssim,rmse_hu,edge_f,grad_err_hu
+L058,Supervised on real pairs,33.3447,0.9293,9.1801,0.8830,2.2495
+L058,"Correlated noise, supervised",32.8879,0.9219,9.5430,0.8564,2.4077
+L058,Correlated noise + C,32.9278,0.9211,9.4642,0.8537,2.4541
+L058,B without selection,31.1318,0.9109,11.7879,0.8526,2.7996
+L058,C with oracle selection,31.4160,0.9138,11.4037,0.8584,2.6749
+L058,C with NIQE,31.4150,0.9138,11.3954,0.8580,2.6722
+L058,D with NIQE,31.3711,0.9135,11.4677,0.8565,2.7011
+L064,Supervised on real pairs,34.2191,0.9244,7.8781,0.8915,2.2455
+L064,"Correlated noise, supervised",33.6964,0.9183,8.4521,0.8786,2.3536
+L064,Correlated noise + C,33.7104,0.9174,8.4135,0.8756,2.4302
+L064,B without selection,31.5942,0.8964,10.7509,0.7861,2.8384
+L064,C with oracle selection,31.8438,0.9000,10.4529,0.7946,2.7264
+L064,C with NIQE,31.8369,0.8997,10.4623,0.7942,2.7323
+L064,D with NIQE,31.7990,0.8993,10.5083,0.7914,2.7518

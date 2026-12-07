@@ -1,0 +1,10 @@
+data/
+downloads/
+.venv*/
+tools/cache/
+tools/torch/
+__pycache__/
+*.pt
+*.pth
+*.dcm
+*.zip

@@ -1,0 +1,119 @@
+{
+ "config": "C",
+ "arch": "unet",
+ "params_m": 1.925025,
+ "seed": 0,
+ "iters": 15000,
+ "beta": 0.0,
+ "val_psnr": 34.51008987426758,
+ "peak_gpu_gb": 5.939404288,
+ "minutes": 5.716827122370402,
+ "log": [
+  {
+   "iter": 1000,
+   "reliable": 0.9845505952835083,
+   "unreliable": 0.015449438244104385
+  },
+  {
+   "iter": 2000,
+   "reliable": 0.9845505952835083,
+   "unreliable": 0.9803370833396912
+  },
+  {
+   "iter": 2500,
+   "loss": 0.10625488311052322,
+   "val_psnr_teacher": 34.54427719116211,
+   "minutes": 0.7705790440241496
+  },
+  {
+   "iter": 3000,
+   "reliable": 0.990168571472168,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 4000,
+   "reliable": 0.990168571472168,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 5000,
+   "loss": 0.10995005816221237,
+   "val_psnr_teacher": 34.5523681640625,
+   "minutes": 1.7163436929384868
+  },
+  {
+   "iter": 5000,
+   "reliable": 0.990168571472168,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 6000,
+   "reliable": 0.9943820238113403,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7000,
+   "reliable": 0.9957865476608276,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7500,
+   "loss": 0.1040283739566803,
+   "val_psnr_teacher": 34.54338836669922,
+   "minutes": 2.7631894826889036
+  },
+  {
+   "iter": 8000,
+   "reliable": 0.9957865476608276,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 9000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 10000,
+   "loss": 0.09157868474721909,
+   "val_psnr_teacher": 34.54521179199219,
+   "minutes": 3.7086492856343587
+  },
+  {
+   "iter": 10000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 11000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12500,
+   "loss": 0.09731508791446686,
+   "val_psnr_teacher": 34.531883239746094,
+   "minutes": 4.756588578224182
+  },
+  {
+   "iter": 13000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 14000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 15000,
+   "loss": 0.100467249751091,
+   "val_psnr_teacher": 34.51008987426758,
+   "minutes": 5.7024445215861
+  }
+ ]
+}
