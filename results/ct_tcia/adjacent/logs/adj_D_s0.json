@@ -1,0 +1,119 @@
+{
+ "config": "D",
+ "arch": "unet",
+ "params_m": 1.925025,
+ "seed": 0,
+ "iters": 15000,
+ "beta": 0.01,
+ "val_psnr": 33.95808792114258,
+ "peak_gpu_gb": 6.889154048,
+ "minutes": 8.19674572944641,
+ "log": [
+  {
+   "iter": 1000,
+   "reliable": 1.0,
+   "unreliable": 0.0
+  },
+  {
+   "iter": 2000,
+   "reliable": 1.0,
+   "unreliable": 0.0
+  },
+  {
+   "iter": 2500,
+   "loss": 0.15334348380565643,
+   "val_psnr_teacher": 33.87196731567383,
+   "minutes": 1.1803563316663106
+  },
+  {
+   "iter": 3000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 4000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 5000,
+   "loss": 0.11503859609365463,
+   "val_psnr_teacher": 33.879032135009766,
+   "minutes": 2.482829471429189
+  },
+  {
+   "iter": 5000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 6000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7500,
+   "loss": 0.10984589159488678,
+   "val_psnr_teacher": 33.90225601196289,
+   "minutes": 4.010476342837015
+  },
+  {
+   "iter": 8000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 9000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 10000,
+   "loss": 0.10108137875795364,
+   "val_psnr_teacher": 33.92890167236328,
+   "minutes": 5.476720098654429
+  },
+  {
+   "iter": 10000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 11000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12500,
+   "loss": 0.10670793801546097,
+   "val_psnr_teacher": 33.947845458984375,
+   "minutes": 6.9397418856620785
+  },
+  {
+   "iter": 13000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 14000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 15000,
+   "loss": 0.11046130955219269,
+   "val_psnr_teacher": 33.95808792114258,
+   "minutes": 8.18228228489558
+  }
+ ]
+}

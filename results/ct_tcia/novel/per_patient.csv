@@ -1,0 +1,7 @@
+patient,method,psnr,ssim,rmse_hu,edge_f,grad_err_hu
+L058,"Estimated noise, supervised",32.8918,0.9225,9.5674,0.8549,2.4282
+L058,Estimated noise + C,32.8419,0.9201,9.5667,0.8506,2.5253
+L058,Estimated noise + D,32.8780,0.9213,9.5418,0.8520,2.4982
+L064,"Estimated noise, supervised",33.7580,0.9203,8.3491,0.8787,2.3274
+L064,Estimated noise + C,33.6928,0.9173,8.3935,0.8748,2.4872
+L064,Estimated noise + D,33.7043,0.9174,8.3841,0.8749,2.4821

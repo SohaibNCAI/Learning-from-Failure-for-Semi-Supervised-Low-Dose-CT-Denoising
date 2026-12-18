@@ -1,0 +1,241 @@
+patients,metric,a,b,n,mean_diff,a_wins,p,p_holm
+all 20,psnr,Estimated noise,Hand-chosen filter,20,0.17605592999629405,15,0.01531219482421875,0.01531219482421875
+all 20,psnr,Hand-chosen filter,BM3D,20,0.4611719162773339,19,3.814697265625e-06,2.288818359375e-05
+all 20,psnr,Estimated noise,BM3D,20,0.6372278462736279,19,3.814697265625e-06,2.288818359375e-05
+all 20,psnr,Estimated noise,Supervised only,20,2.3935756047689902,20,1.9073486328125e-06,2.288818359375e-05
+all 20,psnr,Estimated noise,Full method of [1],20,1.9757639846524904,20,1.9073486328125e-06,2.288818359375e-05
+all 20,psnr,Full method of [1],Supervised only,20,0.4178116201164993,20,1.9073486328125e-06,2.288818359375e-05
+all 20,psnr,Both additions,Estimated noise,20,-0.34503444487498813,1,5.7220458984375e-06,2.288818359375e-05
+all 20,psnr,Both additions,BM3D,20,0.2921934013986398,16,0.00365447998046875,0.0073089599609375
+all 20,psnr,Adjacent loss,Self-supervised (adjacent slices only),20,0.2794985066145964,20,1.9073486328125e-06,2.288818359375e-05
+all 20,psnr,Adjacent loss,Full method of [1],20,0.9928682608998146,20,1.9073486328125e-06,2.288818359375e-05
+all 20,psnr,Adjacent loss,BM3D,20,-0.34566787747904826,3,0.000133514404296875,0.000400543212890625
+all 20,psnr,Real pairs,Estimated noise,20,0.5544294779165749,20,1.9073486328125e-06,2.288818359375e-05
+all 20,ssim,Estimated noise,Hand-chosen filter,20,0.003263460379520078,16,0.0004825592041015625,0.000965118408203125
+all 20,ssim,Hand-chosen filter,BM3D,20,0.008699012506353349,20,1.9073486328125e-06,2.288818359375e-05
+all 20,ssim,Estimated noise,BM3D,20,0.011962472885873427,20,1.9073486328125e-06,2.288818359375e-05
+all 20,ssim,Estimated noise,Supervised only,20,0.029742542416905327,20,1.9073486328125e-06,2.288818359375e-05
+all 20,ssim,Estimated noise,Full method of [1],20,0.023406967071787695,20,1.9073486328125e-06,2.288818359375e-05
+all 20,ssim,Full method of [1],Supervised only,20,0.006335575345117634,20,1.9073486328125e-06,2.288818359375e-05
+all 20,ssim,Both additions,Estimated noise,20,-0.0034360859578423386,3,0.0001678466796875,0.0005035400390625
+all 20,ssim,Both additions,BM3D,20,0.008526386928031088,19,4.76837158203125e-05,0.00019073486328125
+all 20,ssim,Adjacent loss,Self-supervised (adjacent slices only),20,0.0018587910109748196,20,1.9073486328125e-06,2.288818359375e-05
+all 20,ssim,Adjacent loss,Full method of [1],20,0.013729956488486173,19,3.814697265625e-06,2.288818359375e-05
+all 20,ssim,Adjacent loss,BM3D,20,0.0022854623025719057,14,0.08969497680664062,0.08969497680664062
+all 20,ssim,Real pairs,Estimated noise,20,0.006250731621502059,20,1.9073486328125e-06,2.288818359375e-05
+all 20,rmse_hu,Estimated noise,Hand-chosen filter,20,-0.2363241291744203,15,0.00365447998046875,0.0073089599609375
+all 20,rmse_hu,Hand-chosen filter,BM3D,20,-0.5088119799037853,20,1.9073486328125e-06,2.288818359375e-05
+all 20,rmse_hu,Estimated noise,BM3D,20,-0.7451361090782056,19,3.814697265625e-06,2.288818359375e-05
+all 20,rmse_hu,Estimated noise,Supervised only,20,-3.2436344306362805,20,1.9073486328125e-06,2.288818359375e-05
+all 20,rmse_hu,Estimated noise,Full method of [1],20,-2.6476722365367307,20,1.9073486328125e-06,2.288818359375e-05
+all 20,rmse_hu,Full method of [1],Supervised only,20,-0.5959621940995496,20,1.9073486328125e-06,2.288818359375e-05
+all 20,rmse_hu,Both additions,Estimated noise,20,0.45340151630531295,1,3.814697265625e-06,2.288818359375e-05
+all 20,rmse_hu,Both additions,BM3D,20,-0.29173459277289265,16,0.017181396484375,0.017181396484375
+all 20,rmse_hu,Adjacent loss,Self-supervised (adjacent slices only),20,-0.2624124169355687,20,1.9073486328125e-06,2.288818359375e-05
+all 20,rmse_hu,Adjacent loss,Full method of [1],20,-1.4644318081924572,20,1.9073486328125e-06,2.288818359375e-05
+all 20,rmse_hu,Adjacent loss,BM3D,20,0.4381043192660682,2,0.000133514404296875,0.000400543212890625
+all 20,rmse_hu,Real pairs,Estimated noise,20,-0.5524949811272382,20,1.9073486328125e-06,2.288818359375e-05
+all 20,edge_f,Estimated noise,Hand-chosen filter,20,0.0011226127032444022,12,0.36827659606933594,1.0
+all 20,edge_f,Hand-chosen filter,BM3D,20,-0.002157091654395438,9,0.7841262817382812,1.0
+all 20,edge_f,Estimated noise,BM3D,20,-0.0010344789511510355,11,0.9854354858398438,1.0
+all 20,edge_f,Estimated noise,Supervised only,20,0.06027367410294267,19,1.33514404296875e-05,0.0001201629638671875
+all 20,edge_f,Estimated noise,Full method of [1],20,0.051720095931345855,16,8.20159912109375e-05,0.0005741119384765625
+all 20,edge_f,Full method of [1],Supervised only,20,0.008553578171596816,19,6.29425048828125e-05,0.0005035400390625
+all 20,edge_f,Both additions,Estimated noise,20,0.007938350132311528,16,0.0042209625244140625,0.025325775146484375
+all 20,edge_f,Both additions,BM3D,20,0.006903871181160493,13,0.029575347900390625,0.1183013916015625
+all 20,edge_f,Adjacent loss,Self-supervised (adjacent slices only),20,0.004849026452872701,20,1.9073486328125e-06,2.288818359375e-05
+all 20,edge_f,Adjacent loss,Full method of [1],20,0.06097280434240826,20,1.9073486328125e-06,2.288818359375e-05
+all 20,edge_f,Adjacent loss,BM3D,20,0.008218229459911363,13,0.017181396484375,0.085906982421875
+all 20,edge_f,Real pairs,Estimated noise,20,0.013136157956124267,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Estimated noise,Hand-chosen filter,20,-0.028908348988033804,14,0.05316925048828125,0.15950775146484375
+all 20,grad_err_hu,Hand-chosen filter,BM3D,20,-0.36560812456412994,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Estimated noise,BM3D,20,-0.3945164735521637,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Estimated noise,Supervised only,20,-0.906253736640916,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Estimated noise,Full method of [1],20,-0.6794337936700545,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Full method of [1],Supervised only,20,-0.22681994297086155,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Both additions,Estimated noise,20,-0.014956180155909571,16,0.14290618896484375,0.22797393798828125
+all 20,grad_err_hu,Both additions,BM3D,20,-0.40947265370807334,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Adjacent loss,Self-supervised (adjacent slices only),20,-0.06184230559331919,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Adjacent loss,Full method of [1],20,-0.566948007739038,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Adjacent loss,BM3D,20,-0.28203068762114725,20,1.9073486328125e-06,2.288818359375e-05
+all 20,grad_err_hu,Real pairs,Estimated noise,20,-0.03790222790302683,13,0.11398696899414062,0.22797393798828125
+main,psnr,Estimated noise,Hand-chosen filter,10,0.3894044545340119,10,0.001953125,0.0234375
+main,psnr,Hand-chosen filter,BM3D,10,0.32772348018950803,9,0.00390625,0.0234375
+main,psnr,Estimated noise,BM3D,10,0.7171279347235199,10,0.001953125,0.0234375
+main,psnr,Estimated noise,Supervised only,10,3.0963541298557535,10,0.001953125,0.0234375
+main,psnr,Estimated noise,Full method of [1],10,2.648231658921655,10,0.001953125,0.0234375
+main,psnr,Full method of [1],Supervised only,10,0.4481224709340985,10,0.001953125,0.0234375
+main,psnr,Both additions,Estimated noise,10,-0.5627911664372036,0,0.001953125,0.0234375
+main,psnr,Both additions,BM3D,10,0.15433676828631632,7,0.232421875,0.232421875
+main,psnr,Adjacent loss,Self-supervised (adjacent slices only),10,0.07902143854754407,10,0.001953125,0.0234375
+main,psnr,Adjacent loss,Full method of [1],10,1.5059421893244043,10,0.001953125,0.0234375
+main,psnr,Adjacent loss,BM3D,10,-0.42516153487373104,1,0.00390625,0.0234375
+main,psnr,Real pairs,Estimated noise,10,0.5016685660561272,10,0.001953125,0.0234375
+main,ssim,Estimated noise,Hand-chosen filter,10,0.005892777574537944,10,0.001953125,0.0234375
+main,ssim,Hand-chosen filter,BM3D,10,0.010511123919050147,10,0.001953125,0.0234375
+main,ssim,Estimated noise,BM3D,10,0.016403901493588093,10,0.001953125,0.0234375
+main,ssim,Estimated noise,Supervised only,10,0.0421131052169698,10,0.001953125,0.0234375
+main,ssim,Estimated noise,Full method of [1],10,0.034482415687240295,10,0.001953125,0.0234375
+main,ssim,Full method of [1],Supervised only,10,0.007630689529729506,10,0.001953125,0.0234375
+main,ssim,Both additions,Estimated noise,10,-0.005651645516886817,0,0.001953125,0.0234375
+main,ssim,Both additions,BM3D,10,0.010752255976701274,9,0.005859375,0.0234375
+main,ssim,Adjacent loss,Self-supervised (adjacent slices only),10,0.0008718002949836268,10,0.001953125,0.0234375
+main,ssim,Adjacent loss,Full method of [1],10,0.022248919619470776,10,0.001953125,0.0234375
+main,ssim,Adjacent loss,BM3D,10,0.004170405425818568,8,0.130859375,0.130859375
+main,ssim,Real pairs,Estimated noise,10,0.006842887696662992,10,0.001953125,0.0234375
+main,rmse_hu,Estimated noise,Hand-chosen filter,10,-0.4979326987971618,10,0.001953125,0.0234375
+main,rmse_hu,Hand-chosen filter,BM3D,10,-0.4229097871519313,10,0.001953125,0.0234375
+main,rmse_hu,Estimated noise,BM3D,10,-0.9208424859490931,10,0.001953125,0.0234375
+main,rmse_hu,Estimated noise,Supervised only,10,-4.7505726073742265,10,0.001953125,0.0234375
+main,rmse_hu,Estimated noise,Full method of [1],10,-3.965413590754875,10,0.001953125,0.0234375
+main,rmse_hu,Full method of [1],Supervised only,10,-0.7851590166193521,10,0.001953125,0.0234375
+main,rmse_hu,Both additions,Estimated noise,10,0.7810572461435233,0,0.001953125,0.0234375
+main,rmse_hu,Both additions,BM3D,10,-0.13978523980556973,7,0.431640625,0.431640625
+main,rmse_hu,Adjacent loss,Self-supervised (adjacent slices only),10,-0.08994757772948621,10,0.001953125,0.0234375
+main,rmse_hu,Adjacent loss,Full method of [1],10,-2.388095338945879,10,0.001953125,0.0234375
+main,rmse_hu,Adjacent loss,BM3D,10,0.6564757658599027,0,0.001953125,0.0234375
+main,rmse_hu,Real pairs,Estimated noise,10,-0.5867094364288228,10,0.001953125,0.0234375
+main,edge_f,Estimated noise,Hand-chosen filter,10,0.004933893597278316,8,0.009765625,0.068359375
+main,edge_f,Hand-chosen filter,BM3D,10,-0.007244280798723679,3,0.232421875,0.46484375
+main,edge_f,Estimated noise,BM3D,10,-0.002310387201445363,6,0.921875,0.921875
+main,edge_f,Estimated noise,Supervised only,10,0.06637414816644542,9,0.009765625,0.068359375
+main,edge_f,Estimated noise,Full method of [1],10,0.061155041573122,7,0.02734375,0.13671875
+main,edge_f,Full method of [1],Supervised only,10,0.005219106593323419,10,0.001953125,0.0234375
+main,edge_f,Both additions,Estimated noise,10,0.013084515204031599,8,0.083984375,0.2578125
+main,edge_f,Both additions,BM3D,10,0.010774128002586236,8,0.064453125,0.2578125
+main,edge_f,Adjacent loss,Self-supervised (adjacent slices only),10,0.0017381925686342115,10,0.001953125,0.0234375
+main,edge_f,Adjacent loss,Full method of [1],10,0.0794762076436212,10,0.001953125,0.0234375
+main,edge_f,Adjacent loss,BM3D,10,0.016010778869053843,9,0.005859375,0.046875
+main,edge_f,Real pairs,Estimated noise,10,0.011011570903296164,10,0.001953125,0.0234375
+main,grad_err_hu,Estimated noise,Hand-chosen filter,10,-0.061468026537351325,9,0.037109375,0.111328125
+main,grad_err_hu,Hand-chosen filter,BM3D,10,-0.460996910378061,10,0.001953125,0.0234375
+main,grad_err_hu,Estimated noise,BM3D,10,-0.5224649369154124,10,0.001953125,0.0234375
+main,grad_err_hu,Estimated noise,Supervised only,10,-1.4334774111801498,10,0.001953125,0.0234375
+main,grad_err_hu,Estimated noise,Full method of [1],10,-1.1149934657896285,10,0.001953125,0.0234375
+main,grad_err_hu,Full method of [1],Supervised only,10,-0.31848394539052133,10,0.001953125,0.0234375
+main,grad_err_hu,Both additions,Estimated noise,10,0.0030707326224320487,6,0.845703125,1.0
+main,grad_err_hu,Both additions,BM3D,10,-0.5193942042929803,10,0.001953125,0.0234375
+main,grad_err_hu,Adjacent loss,Self-supervised (adjacent slices only),10,-0.028307976142146175,10,0.001953125,0.0234375
+main,grad_err_hu,Adjacent loss,Full method of [1],10,-0.9720274053761818,10,0.001953125,0.0234375
+main,grad_err_hu,Adjacent loss,BM3D,10,-0.37949887650196573,10,0.001953125,0.0234375
+main,grad_err_hu,Real pairs,Estimated noise,10,0.008317254194347123,5,0.625,1.0
+tcia,psnr,Estimated noise,Hand-chosen filter,10,-0.03729259454142379,5,0.625,0.625
+tcia,psnr,Hand-chosen filter,BM3D,10,0.5946203523651598,10,0.001953125,0.0234375
+tcia,psnr,Estimated noise,BM3D,10,0.5573277578237359,9,0.00390625,0.0234375
+tcia,psnr,Estimated noise,Supervised only,10,1.6907970796822265,10,0.001953125,0.0234375
+tcia,psnr,Estimated noise,Full method of [1],10,1.3032963103833264,10,0.001953125,0.0234375
+tcia,psnr,Full method of [1],Supervised only,10,0.38750076929890015,10,0.001953125,0.0234375
+tcia,psnr,Both additions,Estimated noise,10,-0.12727772331277265,1,0.005859375,0.0234375
+tcia,psnr,Both additions,BM3D,10,0.4300500345109633,9,0.009765625,0.029296875
+tcia,psnr,Adjacent loss,Self-supervised (adjacent slices only),10,0.4799755746816487,10,0.001953125,0.0234375
+tcia,psnr,Adjacent loss,Full method of [1],10,0.479794332475225,10,0.001953125,0.0234375
+tcia,psnr,Adjacent loss,BM3D,10,-0.2661742200843655,2,0.01953125,0.0390625
+tcia,psnr,Real pairs,Estimated noise,10,0.6071903897770227,10,0.001953125,0.0234375
+tcia,ssim,Estimated noise,Hand-chosen filter,10,0.0006341431845022117,6,0.375,0.75
+tcia,ssim,Hand-chosen filter,BM3D,10,0.00688690109365655,10,0.001953125,0.0234375
+tcia,ssim,Estimated noise,BM3D,10,0.007521044278158762,10,0.001953125,0.0234375
+tcia,ssim,Estimated noise,Supervised only,10,0.01737197961684085,10,0.001953125,0.0234375
+tcia,ssim,Estimated noise,Full method of [1],10,0.01233151845633509,10,0.001953125,0.0234375
+tcia,ssim,Full method of [1],Supervised only,10,0.00504046116050576,10,0.001953125,0.0234375
+tcia,ssim,Both additions,Estimated noise,10,-0.001220526398797861,3,0.083984375,0.251953125
+tcia,ssim,Both additions,BM3D,10,0.0063005178793609,10,0.001953125,0.0234375
+tcia,ssim,Adjacent loss,Self-supervised (adjacent slices only),10,0.0028457817269660125,10,0.001953125,0.0234375
+tcia,ssim,Adjacent loss,Full method of [1],10,0.00521099335750157,9,0.00390625,0.0234375
+tcia,ssim,Adjacent loss,BM3D,10,0.0004005191793252427,6,0.76953125,0.76953125
+tcia,ssim,Real pairs,Estimated noise,10,0.005658575546341127,10,0.001953125,0.0234375
+tcia,rmse_hu,Estimated noise,Hand-chosen filter,10,0.025284440448321188,5,0.845703125,0.845703125
+tcia,rmse_hu,Hand-chosen filter,BM3D,10,-0.5947141726556393,10,0.001953125,0.0234375
+tcia,rmse_hu,Estimated noise,BM3D,10,-0.5694297322073181,9,0.00390625,0.0234375
+tcia,rmse_hu,Estimated noise,Supervised only,10,-1.7366962538983344,10,0.001953125,0.0234375
+tcia,rmse_hu,Estimated noise,Full method of [1],10,-1.3299308823185871,10,0.001953125,0.0234375
+tcia,rmse_hu,Full method of [1],Supervised only,10,-0.4067653715797473,10,0.001953125,0.0234375
+tcia,rmse_hu,Both additions,Estimated noise,10,0.1257457864671025,1,0.00390625,0.0234375
+tcia,rmse_hu,Both additions,BM3D,10,-0.44368394574021564,9,0.01953125,0.05859375
+tcia,rmse_hu,Adjacent loss,Self-supervised (adjacent slices only),10,-0.4348772561416513,10,0.001953125,0.0234375
+tcia,rmse_hu,Adjacent loss,Full method of [1],10,-0.5407682774390355,10,0.001953125,0.0234375
+tcia,rmse_hu,Adjacent loss,BM3D,10,0.21973287267223354,2,0.064453125,0.12890625
+tcia,rmse_hu,Real pairs,Estimated noise,10,-0.5182805258256534,10,0.001953125,0.0234375
+tcia,edge_f,Estimated noise,Hand-chosen filter,10,-0.0026886681907895118,4,0.10546875,0.52734375
+tcia,edge_f,Hand-chosen filter,BM3D,10,0.0029300974899328035,6,0.322265625,1.0
+tcia,edge_f,Estimated noise,BM3D,10,0.00024142929914329204,5,0.921875,1.0
+tcia,edge_f,Estimated noise,Supervised only,10,0.05417320003943991,10,0.001953125,0.0234375
+tcia,edge_f,Estimated noise,Full method of [1],10,0.042285150289569695,9,0.00390625,0.03125
+tcia,edge_f,Full method of [1],Supervised only,10,0.01188804974987021,9,0.009765625,0.068359375
+tcia,edge_f,Both additions,Estimated noise,10,0.0027921850605914567,8,0.009765625,0.068359375
+tcia,edge_f,Both additions,BM3D,10,0.0030336143597347485,5,0.4921875,1.0
+tcia,edge_f,Adjacent loss,Self-supervised (adjacent slices only),10,0.00795986033711119,10,0.001953125,0.0234375
+tcia,edge_f,Adjacent loss,Full method of [1],10,0.04246940104119529,10,0.001953125,0.0234375
+tcia,edge_f,Adjacent loss,BM3D,10,0.00042568005076888405,4,0.921875,1.0
+tcia,edge_f,Real pairs,Estimated noise,10,0.01526074500895237,10,0.001953125,0.0234375
+tcia,grad_err_hu,Estimated noise,Hand-chosen filter,10,0.0036513285612837175,5,1.0,1.0
+tcia,grad_err_hu,Hand-chosen filter,BM3D,10,-0.2702193387501988,10,0.001953125,0.0234375
+tcia,grad_err_hu,Estimated noise,BM3D,10,-0.26656801018891507,10,0.001953125,0.0234375
+tcia,grad_err_hu,Estimated noise,Supervised only,10,-0.3790300621016822,10,0.001953125,0.0234375
+tcia,grad_err_hu,Estimated noise,Full method of [1],10,-0.2438741215504805,10,0.001953125,0.0234375
+tcia,grad_err_hu,Full method of [1],Supervised only,10,-0.13515594055120173,10,0.001953125,0.0234375
+tcia,grad_err_hu,Both additions,Estimated noise,10,-0.03298309293425119,10,0.001953125,0.0234375
+tcia,grad_err_hu,Both additions,BM3D,10,-0.29955110312316624,10,0.001953125,0.0234375
+tcia,grad_err_hu,Adjacent loss,Self-supervised (adjacent slices only),10,-0.0953766350444922,10,0.001953125,0.0234375
+tcia,grad_err_hu,Adjacent loss,Full method of [1],10,-0.16186861010189418,10,0.001953125,0.0234375
+tcia,grad_err_hu,Adjacent loss,BM3D,10,-0.18456249874032876,10,0.001953125,0.0234375
+tcia,grad_err_hu,Real pairs,Estimated noise,10,-0.08412171000040078,8,0.01953125,0.0390625
+"18, without development patients",psnr,Estimated noise,Hand-chosen filter,18,0.14975130039798598,13,0.05385589599609375,0.05385589599609375
+"18, without development patients",psnr,Hand-chosen filter,BM3D,18,0.45609140854952773,17,1.52587890625e-05,9.1552734375e-05
+"18, without development patients",psnr,Estimated noise,BM3D,18,0.6058427089475137,17,1.52587890625e-05,9.1552734375e-05
+"18, without development patients",psnr,Estimated noise,Supervised only,18,2.3446104257550138,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",psnr,Estimated noise,Full method of [1],18,1.9179752368623342,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",psnr,Full method of [1],Supervised only,18,0.42663518889267926,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",psnr,Both additions,Estimated noise,18,-0.3135453754243503,1,2.288818359375e-05,9.1552734375e-05
+"18, without development patients",psnr,Both additions,BM3D,18,0.29229733352316345,15,0.0065765380859375,0.013153076171875
+"18, without development patients",psnr,Adjacent loss,Self-supervised (adjacent slices only),18,0.3026708074732228,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",psnr,Adjacent loss,Full method of [1],18,0.9518666270615588,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",psnr,Adjacent loss,BM3D,18,-0.3602659008532619,2,0.00025177001953125,0.00075531005859375
+"18, without development patients",psnr,Real pairs,Estimated noise,18,0.5719079435817527,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",ssim,Estimated noise,Hand-chosen filter,18,0.003079607315260333,14,0.00193023681640625,0.0038604736328125
+"18, without development patients",ssim,Hand-chosen filter,BM3D,18,0.0082547689880249,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",ssim,Estimated noise,BM3D,18,0.011334376303285234,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",ssim,Estimated noise,Supervised only,18,0.02988891703955765,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",ssim,Estimated noise,Full method of [1],18,0.023351503916160594,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",ssim,Full method of [1],Supervised only,18,0.006537413123397056,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",ssim,Both additions,Estimated noise,18,-0.003291862351243513,3,0.00067138671875,0.00201416015625
+"18, without development patients",ssim,Both additions,BM3D,18,0.008042513952041721,17,0.00019073486328125,0.000762939453125
+"18, without development patients",ssim,Adjacent loss,Self-supervised (adjacent slices only),18,0.002000320534525689,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",ssim,Adjacent loss,Full method of [1],18,0.013594424253232349,17,1.52587890625e-05,9.1552734375e-05
+"18, without development patients",ssim,Adjacent loss,BM3D,18,0.0015772966403569894,12,0.2121429443359375,0.2121429443359375
+"18, without development patients",ssim,Real pairs,Estimated noise,18,0.006656035474775581,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",rmse_hu,Estimated noise,Hand-chosen filter,18,-0.21091653055693216,13,0.0138702392578125,0.027740478515625
+"18, without development patients",rmse_hu,Hand-chosen filter,BM3D,18,-0.5004203507171642,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",rmse_hu,Estimated noise,BM3D,18,-0.7113368812740962,17,1.52587890625e-05,9.1552734375e-05
+"18, without development patients",rmse_hu,Estimated noise,Supervised only,18,-3.1814325316269736,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",rmse_hu,Estimated noise,Full method of [1],18,-2.5765988077547655,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",rmse_hu,Full method of [1],Supervised only,18,-0.6048337238722081,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",rmse_hu,Both additions,Estimated noise,18,0.4183133130699981,1,1.52587890625e-05,9.1552734375e-05
+"18, without development patients",rmse_hu,Both additions,BM3D,18,-0.2930235682040982,15,0.030364990234375,0.030364990234375
+"18, without development patients",rmse_hu,Adjacent loss,Self-supervised (adjacent slices only),18,-0.28287320870747584,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",rmse_hu,Adjacent loss,Full method of [1],18,-1.4157106488647773,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",rmse_hu,Adjacent loss,BM3D,18,0.4495512776158923,2,0.00041961669921875,0.00125885009765625
+"18, without development patients",rmse_hu,Real pairs,Estimated noise,18,-0.5673987135920144,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",edge_f,Estimated noise,Hand-chosen filter,18,0.0007284428495303,10,0.6705245971679688,1.0
+"18, without development patients",edge_f,Hand-chosen filter,BM3D,18,-0.0023559519859865496,8,0.7660293579101562,1.0
+"18, without development patients",edge_f,Estimated noise,BM3D,18,-0.0016275091364562498,9,0.83172607421875,1.0
+"18, without development patients",edge_f,Estimated noise,Supervised only,18,0.06058487777670921,17,5.340576171875e-05,0.00048065185546875
+"18, without development patients",edge_f,Estimated noise,Full method of [1],18,0.051238687832165966,14,0.00032806396484375,0.00229644775390625
+"18, without development patients",edge_f,Full method of [1],Supervised only,18,0.009346189944543257,17,0.00014495849609375,0.00115966796875
+"18, without development patients",edge_f,Both additions,Estimated noise,18,0.007764849783691075,14,0.01203155517578125,0.0721893310546875
+"18, without development patients",edge_f,Both additions,BM3D,18,0.006137340647234825,11,0.0736846923828125,0.29473876953125
+"18, without development patients",edge_f,Adjacent loss,Self-supervised (adjacent slices only),18,0.00522483129517878,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",edge_f,Adjacent loss,Full method of [1],18,0.06025090162270555,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",edge_f,Adjacent loss,BM3D,18,0.0073847046540833315,11,0.0431671142578125,0.2158355712890625
+"18, without development patients",edge_f,Real pairs,Estimated noise,18,0.013852870912135952,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Estimated noise,Hand-chosen filter,18,-0.027474035015433957,12,0.1083831787109375,0.1628570556640625
+"18, without development patients",grad_err_hu,Hand-chosen filter,BM3D,18,-0.3563053940615613,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Estimated noise,BM3D,18,-0.3837794290769952,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Estimated noise,Supervised only,18,-0.8948497813420959,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Estimated noise,Full method of [1],18,-0.6621859171807535,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Full method of [1],Supervised only,18,-0.2326638641613423,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Both additions,Estimated noise,18,-0.017809038249176345,15,0.08142852783203125,0.1628570556640625
+"18, without development patients",grad_err_hu,Both additions,BM3D,18,-0.4015884673261716,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Adjacent loss,Self-supervised (adjacent slices only),18,-0.06617740206034978,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Adjacent loss,Full method of [1],18,-0.5511086319633351,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Adjacent loss,BM3D,18,-0.272702143859577,18,7.62939453125e-06,9.1552734375e-05
+"18, without development patients",grad_err_hu,Real pairs,Estimated noise,18,-0.04696719359475755,13,0.05385589599609375,0.16156768798828125

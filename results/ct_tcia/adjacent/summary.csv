@@ -1,0 +1,6 @@
+,psnr,psnr,ssim,ssim,rmse_hu,rmse_hu,edge_f,edge_f,grad_err_hu,grad_err_hu
+,mean,std,mean,std,mean,std,mean,std,mean,std
+method,,,,,,,,,,
+Supervised + adjacent loss,32.1970,0.0074,0.9128,0.0001,10.1692,0.0116,0.8673,0.0002,2.4762,0.0020
+"Supervised + adjacent loss, no weighting",31.6075,0.0836,0.9090,0.0006,10.8255,0.0761,0.8629,0.0008,2.6128,0.0199
+Full method + adjacent loss,32.2114,0.0952,0.9134,0.0012,10.2497,0.1049,0.8554,0.0032,2.4922,0.0301

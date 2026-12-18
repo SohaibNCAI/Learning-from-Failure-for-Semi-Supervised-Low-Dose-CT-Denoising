@@ -1,0 +1,7 @@
+patient,method,psnr,ssim,rmse_hu,edge_f,grad_err_hu
+L058,Supervised + adjacent loss,31.8313,0.9171,10.7756,0.8746,2.4878
+L058,"Supervised + adjacent loss, no weighting",31.3040,0.9138,11.3652,0.8700,2.6111
+L058,Full method + adjacent loss,31.9369,0.9188,10.7828,0.8743,2.4952
+L064,Supervised + adjacent loss,32.5643,0.9084,9.5599,0.8600,2.4646
+L064,"Supervised + adjacent loss, no weighting",31.9124,0.9042,10.2832,0.8556,2.6145
+L064,Full method + adjacent loss,32.4873,0.9078,9.7142,0.8365,2.4892

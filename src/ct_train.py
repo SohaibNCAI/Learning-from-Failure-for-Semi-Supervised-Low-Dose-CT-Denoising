@@ -84,7 +84,7 @@ class Databases:
                     unreliable=float(torch.isfinite(self.zu).float().mean()))
 
 
-def train(config, seed, iters, beta=0.0, init=None, tag=None, db_every=DB_EVERY, arch="unet"):
+def train(config, seed, iters, beta=0.0, init=None, tag=None, db_every=DB_EVERY, arch="unet", extra=None):
     torch.manual_seed(seed)
     cpu_gen = torch.Generator().manual_seed(1000 + seed)
     gen = torch.Generator(DEVICE).manual_seed(2000 + seed)
@@ -128,6 +128,8 @@ def train(config, seed, iters, beta=0.0, init=None, tag=None, db_every=DB_EVERY,
                     w = zr / (zx + zr)
                     ph = w * phase_distance(ys, r) + (1 - w) * phase_distance(ys, xu)
                     loss = loss + beta * (ph * v).sum() / v.sum()
+        if extra is not None:                       # optional added loss, see ct_adjacent.py
+            loss = loss + extra(student)
         opt.zero_grad(set_to_none=True)
         loss.backward()
         torch.nn.utils.clip_grad_norm_(student.parameters(), 1.0)

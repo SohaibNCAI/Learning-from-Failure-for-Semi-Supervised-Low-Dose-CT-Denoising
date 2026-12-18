@@ -1,0 +1,119 @@
+{
+ "config": "D",
+ "arch": "unet",
+ "params_m": 1.925025,
+ "seed": 0,
+ "iters": 15000,
+ "beta": 0.01,
+ "val_psnr": 33.25105285644531,
+ "peak_gpu_gb": 6.898431488,
+ "minutes": 12.120905641714732,
+ "log": [
+  {
+   "iter": 1000,
+   "reliable": 0.341292142868042,
+   "unreliable": 0.658707857131958
+  },
+  {
+   "iter": 2000,
+   "reliable": 0.358146071434021,
+   "unreliable": 0.9536516666412354
+  },
+  {
+   "iter": 2500,
+   "loss": 0.11032077670097351,
+   "val_psnr_teacher": 33.2828369140625,
+   "minutes": 1.5044274051984152
+  },
+  {
+   "iter": 3000,
+   "reliable": 0.358146071434021,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 4000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 5000,
+   "loss": 0.11004214733839035,
+   "val_psnr_teacher": 33.22854232788086,
+   "minutes": 3.4312954266866047
+  },
+  {
+   "iter": 5000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 6000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 7500,
+   "loss": 0.10632918030023575,
+   "val_psnr_teacher": 33.23590850830078,
+   "minutes": 5.6601883252461755
+  },
+  {
+   "iter": 8000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 9000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 10000,
+   "loss": 0.09767882525920868,
+   "val_psnr_teacher": 33.23979949951172,
+   "minutes": 7.710735388596853
+  },
+  {
+   "iter": 10000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 11000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 12500,
+   "loss": 0.10033930093050003,
+   "val_psnr_teacher": 33.24342346191406,
+   "minutes": 10.067286352316538
+  },
+  {
+   "iter": 13000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 14000,
+   "reliable": 1.0,
+   "unreliable": 1.0
+  },
+  {
+   "iter": 15000,
+   "loss": 0.10366924852132797,
+   "val_psnr_teacher": 33.25105285644531,
+   "minutes": 12.103941337267559
+  }
+ ]
+}

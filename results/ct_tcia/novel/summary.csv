@@ -1,0 +1,6 @@
+,psnr,psnr,ssim,ssim,rmse_hu,rmse_hu,edge_f,edge_f,grad_err_hu,grad_err_hu
+,mean,std,mean,std,mean,std,mean,std,mean,std
+method,,,,,,,,,,
+"Estimated noise, supervised",33.3238,0.0074,0.9214,0.0001,8.9597,0.0152,0.8668,0.0002,2.3779,0.0006
+Estimated noise + C,33.2663,0.0385,0.9187,0.0007,8.9815,0.0389,0.8626,0.0009,2.5063,0.0219
+Estimated noise + D,33.2902,0.0212,0.9193,0.0006,8.9643,0.0114,0.8634,0.0017,2.4902,0.0215
